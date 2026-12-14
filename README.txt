@@ -1,1 +1,0 @@
-GitHub Pages uchun:\n1) index.html va song.mp3 fayllarini bir xil papkaga yuklang.\n2) GitHub repository > Settings > Pages bo‘limiga kiring.\n3) Deploy from a branch, main va /(root) ni tanlab Save bosing.\n4) Havolani ochganda archa chiqadi. Musiqa avtomatik boshlanmasligi mumkin; brauzer cheklovi sababli «МУСИҚАНИ ЁҚИШ» tugmasini bosing.\n
